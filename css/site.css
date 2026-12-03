@@ -48,7 +48,7 @@ h2{font-size:clamp(1.5rem,5vw,2.2rem);margin:.3rem 0 .6rem;text-transform:upperc
 .step{counter-increment:s}.step::before{content:"0" counter(s);font-family:"Plex Mono",monospace;font-size:2rem;color:var(--cop)}
 .steps{counter-reset:s}
 .app{display:grid;gap:1rem;grid-template-columns:1fr;align-items:center;margin:1rem 0}
-.app img.robot{width:100%;max-width:220px;border-radius:14px;border:2px solid var(--line);justify-self:center}
+.app img.robot{width:100%;max-width:220px;border-radius:14px;border:2px solid var(--line);justify-self:center;height:auto;aspect-ratio:1/1}
 @media(min-width:720px){.app{grid-template-columns:220px 1fr}}
 .app h3{font-size:1.5rem;margin:.3rem 0}
 .shots{display:flex;gap:.8rem;flex-wrap:wrap}.shots figure{margin:0;flex:1 1 200px;max-width:260px}.shots img{width:100%;height:auto;border-radius:10px;border:2px solid var(--line)}.shots figcaption{font-size:.85rem;color:var(--mut)}
@@ -118,6 +118,8 @@ main>.wrap{position:relative}
 /* hero */
 .hero-inner{padding:var(--s4) 1rem 1.5rem}
 .hero{background:linear-gradient(180deg,rgba(26,10,69,.78),rgba(10,15,46,.92) 70%,#2b0f5e 100%),url(/assets/hero-banner.jpg) center top/cover no-repeat,#1a0a45;border-bottom:0}
+.hero{background-image:linear-gradient(180deg,rgba(26,10,69,.78),rgba(10,15,46,.92) 70%,#2b0f5e 100%),image-set(url(/assets/hero-banner.webp) type("image/webp"),url(/assets/hero-banner.jpg) type("image/jpeg"))}
+picture{display:contents}
 .penny{width:104px;height:104px}
 .hero h1{font-size:clamp(1.9rem,8vw,3.6rem);margin:.3rem 0 .5rem}
 .hero p.sub{margin:0 auto var(--s3);font-size:1.02rem}
